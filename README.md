@@ -2,7 +2,7 @@
 
 🎓 Recém-formado em Análise e Desenvolvimento de Sistemas.
 
-💻 Desenvolvedor de Software apaixonado por criar soluções para Web, Mobile e Games.
+💻 Desenvolvedor de Software apaixonado por criar soluções para Web e Mobile.
 
 🚀 Atualmente busco minha primeira oportunidade como Desenvolvedor.
 
