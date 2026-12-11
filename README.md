@@ -40,9 +40,6 @@
 
 ## 🚀 Projetos em destaque
 
-### 🎮 UniceFight
-Jogo de luta 2D desenvolvido como projeto de graduação.
-
 ### 🥬 FruitSystem
 Sistema para gerenciamento de hortifruti, desenvolvido como projeto de graduação.
 
